@@ -1,0 +1,149 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Light",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#2D126B",
+					"name": "Roxo Painel",
+					"slug": "roxo-painel"
+				},
+				{
+					"color": "#F8F6FC",
+					"name": "Deep Midnight",
+					"slug": "deep-midnight"
+				},
+				{
+					"color": "#3D1B95",
+					"name": "Roxo Destaque",
+					"slug": "roxo-destaque"
+				},
+				{
+					"color": "#1A0A3E",
+					"name": "Branco",
+					"slug": "branco"
+				},
+				{
+					"color": "rgba(45,18,107,0.10)",
+					"name": "Borda Sutil",
+					"slug": "borda-sutil"
+				},
+				{
+					"color": "rgba(45,18,107,0.25)",
+					"name": "Decorativo",
+					"slug": "decorativo"
+				}
+			]
+		},
+		"shadow": {
+			"presets": [
+				{
+					"name": "Card Glow",
+					"slug": "card-glow",
+					"shadow": "0 4px 30px rgba(45,18,107,0.08)"
+				},
+				{
+					"name": "Card Hover",
+					"slug": "card-hover",
+					"shadow": "0 8px 40px rgba(45,18,107,0.12)"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--deep-midnight)",
+			"text": "var(--wp--preset--color--branco)"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--branco)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--roxo-painel)"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--roxo-destaque)"
+					}
+				},
+				":focus": {
+					"color": {
+						"text": "var(--wp--preset--color--roxo-destaque)"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--roxo-painel)",
+					"text": "#FFFFFF"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--roxo-destaque)"
+					}
+				},
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--roxo-destaque)"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--branco)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--branco)"
+							}
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--branco)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--roxo-destaque)"
+							}
+						}
+					}
+				}
+			},
+			"core/navigation": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--branco)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--roxo-destaque)"
+							}
+						}
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--borda-sutil)"
+				}
+			}
+		},
+		"css": ".card-painel{background-color:var(--wp--preset--color--roxo-painel);border-radius:28px;padding:var(--wp--preset--spacing--60);color:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s ease}.card-painel:hover{transform:translateY(-5px)}.card-painel.dark{background-color:#1A0A3E;color:#FFFFFF}.card-painel .wp-block-heading,.card-painel p,.card-painel a{color:#FFFFFF}.card-painel a:hover{color:rgba(255,255,255,0.8)}.decorative-number{font-size:clamp(3rem,8vw,6rem);font-weight:700;opacity:.15;line-height:1;pointer-events:none}.subtitle-tag{text-transform:uppercase;font-size:.75rem;letter-spacing:.1em;font-weight:700;opacity:.7}.card-link .wp-block-post-title a{text-decoration:none;color:#FFFFFF}"
+	}
+}

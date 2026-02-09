@@ -1,0 +1,108 @@
+/*
+Theme Name: PainelWP
+Theme URI: https://painelwp.com.br
+Author: PainelWP
+Author URI: https://painelwp.com.br
+Description: Tema block theme para o PainelWP — hub de curadoria sobre o ecossistema WordPress no Brasil. Layout Bento Grid com tons de roxo profundo.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: painelwp
+Tags: blog, news, one-column, custom-colors, custom-menu, editor-style, full-site-editing, block-patterns, wide-blocks
+*/
+
+/* ==========================================================================
+   Bento Grid System
+   ========================================================================== */
+
+.bento-grid.wp-block-group {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: var(--wp--preset--spacing--50, 1.5rem);
+}
+
+.bento-grid-hero.wp-block-group {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: var(--wp--preset--spacing--50, 1.5rem);
+}
+
+.bento-grid-3col.wp-block-group {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: var(--wp--preset--spacing--50, 1.5rem);
+}
+
+.bento-span-2.wp-block-group {
+	grid-column: span 1;
+}
+
+@media (min-width: 782px) {
+	.bento-grid-hero.wp-block-group {
+		grid-template-columns: 2fr 1fr;
+	}
+
+	.bento-grid-3col.wp-block-group {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.bento-span-2.wp-block-group {
+		grid-column: span 2;
+	}
+}
+
+/* ==========================================================================
+   Dark Background Text Readability
+   ========================================================================== */
+
+:root :where(body) {
+	scroll-behavior: smooth;
+}
+
+:root :where(.entry-content p, .wp-block-group p) {
+	opacity: 0.9;
+}
+
+/* ==========================================================================
+   Accessibility — Focus Styles
+   ========================================================================== */
+
+:root :where(:focus-visible) {
+	outline: 2px solid var(--wp--preset--color--roxo-destaque, #3D1B95);
+	outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Card Subtitle Utility
+   ========================================================================== */
+
+:root :where(.card-subtitle) {
+	text-transform: uppercase;
+	font-size: 0.75rem;
+	letter-spacing: 0.1em;
+	font-weight: 700;
+	opacity: 0.7;
+}
+
+/* ==========================================================================
+   Clickable Card Links
+   ========================================================================== */
+
+:root :where(.card-link) {
+	position: relative;
+}
+
+:root :where(.card-link .wp-block-post-title a) {
+	text-decoration: none;
+	color: inherit;
+}
+
+:root :where(.card-link .wp-block-post-title a::after) {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}

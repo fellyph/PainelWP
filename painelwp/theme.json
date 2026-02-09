@@ -1,0 +1,345 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultDuotone": false,
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"palette": [
+				{
+					"color": "#2D126B",
+					"name": "Roxo Painel",
+					"slug": "roxo-painel"
+				},
+				{
+					"color": "#0A0516",
+					"name": "Deep Midnight",
+					"slug": "deep-midnight"
+				},
+				{
+					"color": "#3D1B95",
+					"name": "Roxo Destaque",
+					"slug": "roxo-destaque"
+				},
+				{
+					"color": "#FFFFFF",
+					"name": "Branco",
+					"slug": "branco"
+				},
+				{
+					"color": "rgba(255,255,255,0.1)",
+					"name": "Borda Sutil",
+					"slug": "borda-sutil"
+				},
+				{
+					"color": "rgba(255,255,255,0.2)",
+					"name": "Decorativo",
+					"slug": "decorativo"
+				}
+			]
+		},
+		"typography": {
+			"dropCap": false,
+			"fontFamilies": [
+				{
+					"fontFamily": "'Plus Jakarta Sans', sans-serif",
+					"name": "Plus Jakarta Sans",
+					"slug": "plus-jakarta-sans",
+					"fontFace": [
+						{
+							"fontFamily": "Plus Jakarta Sans",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/plus-jakarta-sans/PlusJakartaSans.woff2" ]
+						},
+						{
+							"fontFamily": "Plus Jakarta Sans",
+							"fontWeight": "500",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/plus-jakarta-sans/PlusJakartaSans.woff2" ]
+						},
+						{
+							"fontFamily": "Plus Jakarta Sans",
+							"fontWeight": "600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/plus-jakarta-sans/PlusJakartaSans.woff2" ]
+						},
+						{
+							"fontFamily": "Plus Jakarta Sans",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/plus-jakarta-sans/PlusJakartaSans.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "Small",
+					"size": "0.875rem",
+					"slug": "small"
+				},
+				{
+					"fluid": {
+						"min": "1rem",
+						"max": "1.125rem"
+					},
+					"name": "Medium",
+					"size": "1.125rem",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"min": "1.25rem",
+						"max": "1.5rem"
+					},
+					"name": "Large",
+					"size": "1.5rem",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"min": "1.75rem",
+						"max": "2.5rem"
+					},
+					"name": "X-Large",
+					"size": "2.5rem",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"min": "2.5rem",
+						"max": "4rem"
+					},
+					"name": "XX-Large",
+					"size": "4rem",
+					"slug": "xx-large"
+				}
+			]
+		},
+		"spacing": {
+			"spacingScale": {
+				"steps": 0
+			},
+			"spacingSizes": [
+				{ "name": "2XS", "size": "0.5rem", "slug": "20" },
+				{ "name": "XS", "size": "0.75rem", "slug": "30" },
+				{ "name": "S", "size": "1rem", "slug": "40" },
+				{ "name": "M", "size": "1.5rem", "slug": "50" },
+				{ "name": "L", "size": "2rem", "slug": "60" },
+				{ "name": "XL", "size": "3rem", "slug": "70" },
+				{ "name": "2XL", "size": "5rem", "slug": "80" }
+			],
+			"units": [ "%", "px", "em", "rem", "vh", "vw" ]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1280px"
+		},
+		"border": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		},
+		"shadow": {
+			"presets": [
+				{
+					"name": "Card Glow",
+					"slug": "card-glow",
+					"shadow": "0 4px 30px rgba(45,18,107,0.3)"
+				},
+				{
+					"name": "Card Hover",
+					"slug": "card-hover",
+					"shadow": "0 8px 40px rgba(61,27,149,0.4)"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--deep-midnight)",
+			"text": "var(--wp--preset--color--branco)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--plus-jakarta-sans)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"padding": {
+				"top": "0",
+				"right": "var(--wp--preset--spacing--50)",
+				"bottom": "0",
+				"left": "var(--wp--preset--spacing--50)"
+			},
+			"blockGap": "var(--wp--preset--spacing--50)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "600",
+					"letterSpacing": "-0.02em",
+					"lineHeight": "1.2"
+				},
+				"color": {
+					"text": "var(--wp--preset--color--branco)"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xx-large)"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-large)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--branco)"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--roxo-destaque)"
+					}
+				},
+				":focus": {
+					"color": {
+						"text": "var(--wp--preset--color--roxo-destaque)"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--roxo-painel)",
+					"text": "var(--wp--preset--color--branco)"
+				},
+				"border": {
+					"radius": "24px"
+				},
+				"typography": {
+					"fontWeight": "600",
+					"fontSize": "var(--wp--preset--font-size--small)"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--roxo-destaque)"
+					}
+				},
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--roxo-destaque)"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontWeight": "500"
+				},
+				"elements": {
+					"link": {
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--roxo-destaque)"
+							}
+						}
+					}
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)",
+					"fontWeight": "700",
+					"letterSpacing": "-0.02em"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--branco)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--branco)"
+							}
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--branco)"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--roxo-destaque)"
+							}
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/query-pagination": {
+				"typography": {
+					"fontWeight": "600",
+					"fontSize": "var(--wp--preset--font-size--small)"
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--borda-sutil)"
+				},
+				"border": {
+					"color": "currentColor",
+					"style": "solid",
+					"width": "0 0 1px 0"
+				}
+			},
+			"core/search": {
+				"border": {
+					"radius": "24px",
+					"width": "1px",
+					"color": "var(--wp--preset--color--borda-sutil)"
+				}
+			}
+		},
+		"css": ".card-painel{background-color:var(--wp--preset--color--roxo-painel);border-radius:28px;padding:var(--wp--preset--spacing--60);color:var(--wp--preset--color--branco);display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s ease}.card-painel:hover{transform:translateY(-5px)}.card-painel.dark{background-color:var(--wp--preset--color--deep-midnight)}.decorative-number{font-size:clamp(3rem,8vw,6rem);font-weight:700;opacity:.15;line-height:1;pointer-events:none}.subtitle-tag{text-transform:uppercase;font-size:.75rem;letter-spacing:.1em;font-weight:700;opacity:.7}.card-link .wp-block-post-title a{text-decoration:none;color:inherit}"
+	},
+	"templateParts": [
+		{
+			"area": "header",
+			"name": "header",
+			"title": "Header"
+		},
+		{
+			"area": "footer",
+			"name": "footer",
+			"title": "Footer"
+		}
+	]
+}
