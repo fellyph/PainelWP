@@ -15,7 +15,7 @@ Dark Bento Grid design with deep purple tones. Language: pt-BR.
 
 ```bash
 cd painelwp
-npx @wp-playground/cli@latest server --auto-mount --port=9400 --login
+npx @wp-playground/cli@latest server --auto-mount --port=9400 --blueprint=../blueprint.json
 ```
 
 - Opens at http://localhost:9400
